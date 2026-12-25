@@ -1,0 +1,9 @@
+{
+  "name": "hiyori-prompt-craft",
+  "description": "ひよりあかね系コンテンツ向けに、SDXL系（Illustrious/NoobAI）とAnima系の画像生成プロンプト（ポジティブ＋ネガティブ）を作り・直すスキル。キャラの核、構図・映えのコツ、全年齢エロ可愛いのさじ加減、モデル別の作法を含む",
+  "version": "1.0.0",
+  "author": {
+    "name": "hiyori-akane",
+    "url": "https://github.com/hiyori-akane"
+  }
+}

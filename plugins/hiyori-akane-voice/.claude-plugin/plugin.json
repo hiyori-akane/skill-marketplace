@@ -1,0 +1,9 @@
+{
+  "name": "hiyori-akane-voice",
+  "description": "ひよりあかね（Hiyori Akane）の文体・声色を模倣して、ブログ記事、Note投稿、掲示板投稿、X（Twitter）ポスト、お知らせ文などを作るスキル。Noteの表（KaTeX記法）の書き方も含む",
+  "version": "1.0.0",
+  "author": {
+    "name": "hiyori-akane",
+    "url": "https://github.com/hiyori-akane"
+  }
+}

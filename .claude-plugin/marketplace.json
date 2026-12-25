@@ -12,6 +12,18 @@
       "source": "./plugins/moss-image-craft",
       "category": "creative",
       "description": "MOSS-Image（OpenMOSS の文字を描ける 5B text-to-image）を Mac で動かし、セリフ入りの4コマ・8コマ漫画、文字入りポスター、OGP・サムネイル、成人向けイラストまでを作るスキル。mflux・moss-image-mlx・ComfyUI の3通りの動かし方、漫画とバナーの JSON プロンプト生成、実画像のはめ込み、既知の不具合（長いプロンプトで真っ黒・文字抜け）の直し方を含む"
+    },
+    {
+      "name": "hiyori-akane-voice",
+      "source": "./plugins/hiyori-akane-voice",
+      "category": "writing",
+      "description": "ひよりあかね（Hiyori Akane）の文体・声色を模倣して、ブログ記事、Note投稿、掲示板投稿、X（Twitter）ポスト、お知らせ文などを作るスキル。Noteの表（KaTeX記法）の書き方も含む"
+    },
+    {
+      "name": "hiyori-prompt-craft",
+      "source": "./plugins/hiyori-prompt-craft",
+      "category": "creative",
+      "description": "ひよりあかね系コンテンツ向けに、SDXL系（Illustrious/NoobAI）とAnima系の画像生成プロンプト（ポジティブ＋ネガティブ）を作り・直すスキル。キャラの核、構図・映えのコツ、全年齢エロ可愛いのさじ加減、モデル別の作法を含む"
     }
   ]
 }

@@ -21,3 +21,18 @@ npx skills add hiyori-akane/skill-marketplace --skill moss-image-craft
 ## ライセンス
 
 MIT License（`LICENSE`）
+
+## 一緒に入っているスキル
+
+- `hiyori-akane-voice` — ひよりあかねの文体で文章を書く
+- `hiyori-prompt-craft` — ひよりあかね向けの画像生成プロンプト（SDXL / Anima）
+
+```bash
+npx skills add hiyori-akane/skill-marketplace --skill hiyori-akane-voice
+npx skills add hiyori-akane/skill-marketplace --skill hiyori-prompt-craft
+```
+
+```
+/plugin install hiyori-akane-voice@skill-marketplace
+/plugin install hiyori-prompt-craft@skill-marketplace
+```

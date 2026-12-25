@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "skill-marketplace",
+  "description": "Agent Skills for Claude Code and other AI coding tools",
+  "owner": {
+    "name": "hiyori-akane",
+    "url": "https://github.com/hiyori-akane"
+  },
+  "plugins": [
+    {
+      "name": "moss-image-craft",
+      "source": "./plugins/moss-image-craft",
+      "category": "creative",
+      "description": "MOSS-Image（OpenMOSS の文字を描ける 5B text-to-image）を Mac で動かし、セリフ入りの4コマ・8コマ漫画、文字入りポスター、OGP・サムネイル、成人向けイラストまでを作るスキル。mflux・moss-image-mlx・ComfyUI の3通りの動かし方、漫画とバナーの JSON プロンプト生成、実画像のはめ込み、既知の不具合（長いプロンプトで真っ黒・文字抜け）の直し方を含む"
+    }
+  ]
+}
